@@ -4,6 +4,7 @@ const citations = {
   author={Ye, Junhao and Pan, Dingrong and Liu, Hanyuan and Hu, Yuchen and Zhou, Jie and Xu, Ke and Fang, Xinwei and Wang, Xi and Guan, Nan and Jiang, Zhe},
   booktitle={Proceedings of the 63rd ACM/IEEE Design Automation Conference (DAC)},
   year={2026},
+  doi={10.1145/3770743.3811404},
   url={https://arxiv.org/abs/2605.04704}
 }`,
   smartcraft: `@inproceedings{zhou2026smartcraft,
