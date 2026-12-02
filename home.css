@@ -2199,6 +2199,55 @@ main > .section-band {
 #honors .awards-list span {
   color: #222;
 }
+/* Awards read across each row, from newest to oldest. */
+#honors .awards-list {
+  width: 100%;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 30px;
+}
+#honors .awards-list li {
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 12px;
+}
+.email-trigger { cursor: pointer; }
+.email-dialog {
+  box-sizing: border-box;
+  width: min(520px, calc(100% - 32px));
+  max-height: calc(100dvh - 48px);
+  margin: auto;
+  padding: 26px;
+  border: 1px solid #ddd8cb;
+  border-radius: 12px;
+  background: #fffdf7;
+  color: #222;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, .18);
+}
+.email-dialog::backdrop { background: rgba(25, 30, 40, .38); }
+.email-dialog-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.email-dialog-heading h2 { margin: 0; font-size: 1.35rem; }
+.email-close {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #555;
+  font: 1.6rem/1 sans-serif;
+  cursor: pointer;
+}
+.email-close:hover { background: #f0ece2; }
+.email-option { padding-top: 20px; }
+.email-option + .email-option { margin-top: 20px; border-top: 1px solid #e4dfd3; }
+.email-option h3 { margin: 0 0 4px; font-size: 1rem; }
+.email-option p { margin: 0 0 8px; color: #626772; font-size: .88rem; line-height: 1.5; }
+.email-option a { overflow-wrap: anywhere; font-size: .96rem; text-underline-offset: 3px; }
+.email-dialog :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 600px) {
+  #honors .awards-list { grid-template-columns: minmax(0, 1fr); }
+  .email-dialog { padding: 20px; }
+}
 /* Keep the two 2026 competition highlights side by side on desktop. */
 .competition-grid.competition-highlights {
   grid-template-columns: repeat(2, minmax(0, 1fr));

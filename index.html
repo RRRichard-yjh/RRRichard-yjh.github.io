@@ -61,7 +61,7 @@
 </div>
 </section>
 <div aria-label="Profile links" class="social-links">
-<a class="social-btn" href="mailto:RRRichard_yjh@163.com">✉  Email</a>
+<button class="social-btn email-trigger" type="button" aria-haspopup="dialog" aria-controls="email-dialog">✉  Email</button>
 <a class="social-btn" href="https://zhejianguk.github.io/group.html" rel="noopener noreferrer" target="_blank">⌁  Research Group</a>
 
 <a aria-label="Google Scholar profile" class="social-btn" href="https://scholar.google.com/citations?view_op=list_works&amp;hl=zh-CN&amp;user=9KBqWbkAAAAJ" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="social-icon" viewBox="0 0 24 24"><path d="M12 3 2 8.5l10 5.5 8-4.4V16h2V8.5L12 3Z"/><path d="M6 12.5V17c3.2 2.2 8.8 2.2 12 0v-4.5l-6 3.3-6-3.3Z"/></svg> Google Scholar</a>
@@ -87,7 +87,7 @@
 
 <li class="news-item news-hidden"><span class="news-date">07 / 2024</span><span class="news-content">Invited to speak as a representative of the college's undergraduate graduates. <a href="https://mp.weixin.qq.com/s?__biz=MjM5OTkzNjIxNA==&amp;mid=2650891968&amp;idx=1&amp;sn=98080967c620c0be7cc7b262415427bc" rel="noopener noreferrer" target="_blank">[Report]</a></span></li>
 <li class="news-item news-hidden"><span class="news-date">06 / 2024</span><span class="news-content">Awarded the <strong>Honors Bachelor's Degree（荣誉学士）</strong> by Shenzhen University.</span></li>
-<li class="news-item news-hidden"><span class="news-date">06 / 2024</span><span class="news-content">Awarded the <strong>Outstanding Graduate（优秀毕业生）</strong> honor by Shenzhen University.</span></li>
+<li class="news-item news-hidden"><span class="news-date">06 / 2024</span><span class="news-content">Awarded the <strong>Outstanding Graduate (B.S.)（本科优秀毕业生）</strong> honor by Shenzhen University.</span></li>
 <li class="news-item news-hidden news-featured"><span class="news-date">12 / 2023</span><span class="news-content"><span class="news-badge">FEATURED</span>Received the <strong>"Excellent Star of SZU"（荔园卓越之星）</strong>, the highest honor for undergraduate students at Shenzhen University, ranking <strong>4th among 29,000 undergraduates (top 0.0138%)</strong>! <a href="https://mp.weixin.qq.com/s/JQpr91qI14_ukdfJMDalTw" rel="noopener noreferrer" target="_blank">[Report]</a></span></li>
 <li class="news-item news-hidden"><span class="news-date">09 / 2023</span><span class="news-content">Ranked <strong>1st among 103 students</strong> in the comprehensive evaluation and earned a recommendation for graduate study at Southeast University.</span></li>
 <li class="news-item news-hidden"><span class="news-date">09 / 2023</span><span class="news-content">Received the <strong>National Scholarship（国家奖学金）</strong>, the highest honor for undergraduate students.</span></li>
@@ -191,8 +191,9 @@
 <section aria-labelledby="honors-heading" class="phase-section" id="honors">
 <h2 class="section-title" id="honors-heading">Awards <span class="section-subtitle">荣誉</span></h2>
 <ul class="awards-list">
-<li><time datetime="2025">2025</time><span>Jicui Graduate（集萃研究生）</span></li>
-<li><time datetime="2024">2024</time><span>Outstanding Graduate（优秀毕业生）</span></li>
+<li><time datetime="2026">2026</time><span>Jicui Graduate · Ph.D.（博士生集萃研究生）</span></li>
+<li><time datetime="2025">2025</time><span>Jicui Graduate · Master's（硕士生集萃研究生）</span></li>
+<li><time datetime="2024">2024</time><span>Outstanding Graduate (B.S.)（本科优秀毕业生）</span></li>
 <li><time datetime="2024">2024</time><span>Honors Bachelor’s Degree（荣誉学士）</span></li>
 <li><time datetime="2023">2023</time><span>Excellent Star of SZU（荔园卓越之星）</span></li>
 <li><time datetime="2023">2023</time><span>National Scholarship（国家奖学金）</span></li>
@@ -237,5 +238,10 @@
 </main>
 <footer class="site-footer"><p>© 2026 Junhao Ye · Last updated September 2026</p><a class="back-to-top" href="#top">↑ Back to top</a></footer>
 </div>
+<dialog class="email-dialog" id="email-dialog" aria-labelledby="email-dialog-title">
+<div class="email-dialog-heading"><h2 id="email-dialog-title">Get in touch</h2><form method="dialog"><button class="email-close" aria-label="Close email details" autofocus>×</button></form></div>
+<div class="email-option"><h3>Personal email</h3><p>Collaborations, career opportunities, and internships.</p><a href="mailto:RRRichard_yjh@163.com">RRRichard_yjh@163.com</a></div>
+<div class="email-option"><h3>University email</h3><p>Academic correspondence, including questions about my arXiv papers.</p><a href="mailto:230268717@seu.edu.cn">230268717@seu.edu.cn</a></div>
+</dialog>
 <script src="home.js"></script></body>
 </html>

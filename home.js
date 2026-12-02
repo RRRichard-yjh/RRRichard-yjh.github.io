@@ -77,6 +77,19 @@ document.querySelectorAll("[data-cite]").forEach((button) => {
   });
 });
 
+const emailDialog = document.getElementById("email-dialog");
+const emailTrigger = document.querySelector(".email-trigger");
+if (emailDialog && emailTrigger) {
+  emailTrigger.addEventListener("click", () => emailDialog.showModal());
+  emailDialog.addEventListener("click", (event) => {
+    const bounds = emailDialog.getBoundingClientRect();
+    if (event.target === emailDialog && (
+      event.clientX < bounds.left || event.clientX > bounds.right ||
+      event.clientY < bounds.top || event.clientY > bounds.bottom
+    )) emailDialog.close();
+  });
+}
+
 const quickLinks = [...document.querySelectorAll(".quick-nav-link")];
 const quickSections = quickLinks
   .map((link) => document.getElementById(link.getAttribute("href").slice(1)))
