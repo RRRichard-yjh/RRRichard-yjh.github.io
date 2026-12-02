@@ -2199,3 +2199,35 @@ main > .section-band {
 #honors .awards-list span {
   color: #222;
 }
+/* Keep the two 2026 competition highlights side by side on desktop. */
+.competition-grid.competition-highlights {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+.competition-highlights .competition-featured {
+  grid-column: auto;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  width: 100%;
+  gap: 0;
+  align-self: stretch;
+}
+.competition-highlights .competition-featured .achievement-media {
+  height: auto;
+  aspect-ratio: 3 / 2;
+}
+.competition-highlights .competition-eda .achievement-media img {
+  object-fit: contain;
+}
+.competition-highlights .competition-featured-copy {
+  align-self: start;
+  padding: 18px 2px 4px;
+}
+.competition-highlights .competition-featured-copy p {
+  max-width: none;
+}
+@media (max-width: 700px) {
+  .competition-grid.competition-highlights {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
