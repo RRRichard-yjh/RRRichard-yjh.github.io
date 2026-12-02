@@ -90,10 +90,10 @@ if (emailDialog && emailTrigger) {
   });
 }
 
-const quickLinks = [...document.querySelectorAll(".quick-nav-link")];
-const quickSections = quickLinks
+const quickLinks = [...document.querySelectorAll(".quick-nav-link, .site-nav a")];
+const quickSections = [...new Set(quickLinks
   .map((link) => document.getElementById(link.getAttribute("href").slice(1)))
-  .filter(Boolean);
+  .filter(Boolean))];
 const sectionVisibility = new Map();
 
 const setActiveQuickLink = (activeId) => {
