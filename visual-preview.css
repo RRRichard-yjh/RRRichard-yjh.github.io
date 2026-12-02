@@ -1,15 +1,15 @@
 /* Isolated visual proposal. Content and destinations remain unchanged. */
 :root {
   --max-width: 1120px;
-  --bg: #fdf9f2;
+  --bg: #faf9f6;
   --text: #1a1a1a;
   --text-muted: #666;
   --text-light: #888;
-  --accent: #2563eb;
-  --accent-hover: #1d4ed8;
-  --border: #e1ddd5;
+  --accent: #365e86;
+  --accent-hover: #244565;
+  --border: #dedfdc;
   --panel-bg: #fff;
-  --card-shadow: 0 3px 7px rgba(70, 54, 32, .025), 0 12px 28px rgba(70, 54, 32, .045);
+  --card-shadow: 0 3px 7px rgba(38, 45, 52, .025), 0 12px 28px rgba(38, 45, 52, .045);
   --card-radius: 14px;
 }
 html { scroll-padding-top: 96px; }
@@ -75,12 +75,12 @@ main > #news, main > .phase-section {
 }
 main > #news { padding-top: 50px; }
 main > .section-band {
-  --section-band-bg: #fff7e6;
+  --section-band-bg: #f1eee7;
   background: var(--section-band-bg) !important;
   box-shadow: 0 0 0 100vmax var(--section-band-bg);
   clip-path: inset(0 -100vmax);
 }
-main > #competitions.section-band, main > #media.section-band { --section-band-bg: #fff7e6; }
+main > #competitions.section-band, main > #media.section-band { --section-band-bg: #f1eee7; }
 main > .phase-section::before, main > #news::before {
   content: '';
   position: absolute;
@@ -252,27 +252,27 @@ main > #news::before { display: none; }
   .competition-featured-copy p { font-size: .82rem; line-height: 1.5; }
   .competition-featured-copy a { margin-top: 10px; }
 }
-/* Original warm-white and pale-gold palette, with the revised small typography. */
+/* Muted warm-white and neutral section tones, with restrained blue accents. */
 .header-topline, .name-cn, .site-header .tagline, .site-header .tagline a,
 .section-subtitle, .section-lead, #research .section-lead { color: #727272; }
 .site-header .tagline { font-family: var(--font-serif); font-size: .94rem; }
-.site-nav { border-color: #e1ddd5; background: rgba(255,255,255,.96); box-shadow: 0 3px 15px rgba(35,40,50,.045); border-radius: 8px; }
+.site-nav { border-color: #dedfdc; background: rgba(255,255,255,.96); box-shadow: 0 3px 15px rgba(35,40,50,.045); border-radius: 8px; }
 .site-nav a { font-family: var(--font-serif); font-size: .83rem; color: #666; }
-.site-nav a:hover, .site-nav a.is-active { background: #edf2fc; color: var(--accent); }
-.bio-text .bio-zh { background: #f0f2f7; color: #727272; border-left-color: #90a9df; }
-.social-btn, .pub-link { background: #fff; border-color: #dededb; color: #526b91; }
-.social-btn:hover, .pub-link:hover { background: #eef3fc; border-color: #b5c6e4; }
+.site-nav a:hover, .site-nav a.is-active { background: #eaf0f5; color: var(--accent); }
+.bio-text .bio-zh { background: #eef1f3; color: #727272; border-left-color: #9aafc2; }
+.social-btn, .pub-link { background: #fff; border-color: #dededb; color: #526c83; }
+.social-btn:hover, .pub-link:hover { background: #edf2f6; border-color: #b7c7d4; }
 .social-btn.email-trigger { background: var(--accent); border-color: var(--accent); }
 .social-btn.email-trigger:hover { background: var(--accent-hover); }
-main > .phase-section::before { background: #e1ddd5; }
+main > .phase-section::before { background: #dedfdc; }
 .news-panel, .pub-list, #education .edu-list, .experience-item,
 .research-source-figure, .research-direction, .profile-film, .feature-card,
 .competition-highlights .competition-featured.achievement-card-photo {
   background: #fff;
-  border-color: #e1ddd5;
+  border-color: #dedfdc;
 }
-.news-date { background: #f0ede8; color: #727272; }
-.news-item.news-featured { background: #fff9ec; border-left-color: #b69a6a; }
+.news-date { background: #efefeb; color: #727272; }
+.news-item.news-featured { background: #f4f3ed; border-left-color: #a49b86; }
 .news-toggle { color: #777; }
 .competition-kicker, .achievement-year { color: var(--accent); }
 #honors .awards-list time { color: #4d5662; }
@@ -280,13 +280,13 @@ main > .phase-section::before { background: #e1ddd5; }
 .pub-title a { color: #222; }
 .pub-item { border-color: #e7e4df; }
 .pub-authors { color: #777; }
-.venue-tier { background: #eef4fc; color: #496987; border-color: #d4e0ef; }
+.venue-tier { background: #edf2f6; color: #496987; border-color: #d8e2e9; }
 .research-direction h3, .competition-featured .achievement-body h3,
 .competition-featured-copy h3, .experience-content h3, .feature-card-body strong,
 #beyond .beyond-content h3 { font-family: var(--font-serif); }
 .research-direction h3 { font-size: 1rem; }
 .research-direction p, #research .section-lead, #research .research-direction p { font-family: var(--font-serif); }
-#beyond .beyond-item { background: #fff !important; border-color: #e1ddd5; }
+#beyond .beyond-item { background: #fff !important; border-color: #dedfdc; }
 @media (min-width: 1180px) {
   .container {
     width: calc(100% - 200px);
@@ -324,7 +324,7 @@ main > .phase-section::before { background: #e1ddd5; }
     color: #777;
     white-space: normal;
   }
-  .quick-nav-link:hover, .quick-nav-link.is-active { color: var(--accent); background: #edf2fc; }
+  .quick-nav-link:hover, .quick-nav-link.is-active { color: var(--accent); background: #eaf0f5; }
   .quick-nav-link.is-active { border-right: 2px solid var(--accent); font-weight: 600; }
 }
 @media (prefers-reduced-motion: reduce) {
